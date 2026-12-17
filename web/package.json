@@ -14,7 +14,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "wouter": "^3.13.0"
